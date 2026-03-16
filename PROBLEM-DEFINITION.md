@@ -24,3 +24,20 @@
 |18 | Maintenance required? | Easy cleaning and maintenance. | Yes |  | Yes |
 |19 | Noise level? | Low noise operation. | Yes | Yes | Yes |
 |20 | Safety features? | Safe wiring and covered motors. | Yes | Yes | Yes |
+
+
+
+## Identifying Client's Objectives
+
+| Sl No. | Objectives |
+|------|-------------|
+| 1 | Fully automatic floor cleaning system |
+| 2 | Lightweight and compact design for easy movement |
+| 3 | Economical and cost-effective for regular use |
+| 4 | Eco-friendly operation with minimal power consumption |
+| 5 | Portable and easy to carry between different locations |
+| 6 | User-friendly controls for simple operation |
+| 7 | Ability to clean different floor surfaces effectively |
+| 8 | Time-saving compared to manual cleaning |
+| 9 | Durable structure for long-term usage |
+| 10 | Safe operation for home and indoor environments |
