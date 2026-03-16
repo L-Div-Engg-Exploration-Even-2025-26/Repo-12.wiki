@@ -56,3 +56,24 @@
 | 8 | Design should be safe and simple to operate |
 | 9 | Cleaning system should include sweeping and mopping mechanism |
 | 10 | Robot should detect and avoid obstacles during cleaning |
+
+## Problem Definition
+
+Manual floor cleaning requires significant time and physical effort. Elderly people and busy individuals often find it difficult to clean floors regularly. Traditional cleaning methods may also be inefficient and tiring for daily use.
+
+To address this problem, there is a need for an affordable and automatic floor cleaning robot that can sweep and mop the floor efficiently. The proposed floor cleaning bot should reduce human effort, save time, and provide a convenient and safe cleaning solution for homes and small indoor environments.
+
+## Establishing the Functions
+
+| Sl No. | Functions |
+|------|-----------|
+| 1 | Consumes electrical energy from a rechargeable battery as power source |
+| 2 | Starts cleaning operation through switch or controller input |
+| 3 | Detects obstacles using sensors and avoids collision |
+| 4 | Moves across the floor using DC motors and wheels |
+| 5 | Sweeps dust and dirt using rotating brushes |
+| 6 | Mops the floor using a mop pad or rotating mop disc |
+| 7 | Collects dust and debris into a small dust container |
+| 8 | Cleans one room or floor area at a time |
+| 9 | Operates automatically with microcontroller control |
+| 10 | Stops operation when cleaning cycle is complete or battery is low |
