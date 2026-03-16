@@ -41,3 +41,18 @@
 | 8 | Time-saving compared to manual cleaning |
 | 9 | Durable structure for long-term usage |
 | 10 | Safe operation for home and indoor environments |
+
+## Identifying Constraints
+
+| Sl No. | Constraints |
+|------|-------------|
+| 1 | Budget of Rs. 5000 for building the floor cleaning robot |
+| 2 | Robot should clean one room floor at a time |
+| 3 | Maximum robot dimensions within 2 ft × 2 ft × 2 ft |
+| 4 | Time limit of 3 months to design and build the prototype |
+| 5 | Use easily available components like DC motors, Arduino, and sensors |
+| 6 | Robot should be lightweight and portable |
+| 7 | Power supply should be a low-voltage rechargeable battery |
+| 8 | Design should be safe and simple to operate |
+| 9 | Cleaning system should include sweeping and mopping mechanism |
+| 10 | Robot should detect and avoid obstacles during cleaning |
