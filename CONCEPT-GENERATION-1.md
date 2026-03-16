@@ -1,10 +1,13 @@
 ## Establishing Functions
 
-| Team | Sl No. | Functions from User Perspective | Functions from Designer Perspective |
-|------|--------|--------------------------------|------------------------------------|
-| 12 | 1 | Writing of the given text | Intake of paper sheet |
-| 12 | 2 |  | Manual input of the text |
-| 12 | 3 |  | Writing of the text |
+| Team 12 | Functions from User Perspective | Functions from Designer Perspective |
+|------|--------------------------------|------------------------------------|
+| 1 | Automatic floor cleaning | Intake of dust and dirt |
+| 2 | Easy start/stop operation | Power supply management |
+| 3 | Cleaning different floor surfaces | Rotating brush / mop mechanism |
+| 4 | Portable and easy to move | Lightweight structural design |
+| 5 | Minimal user effort | Motor control system |
+| 6 | Safe and reliable operation | Obstacle detection and navigation |
 
 ## FUNCTION TREE
 
